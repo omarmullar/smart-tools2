@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Unit Converter - Smart Tools</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Unit Converter</h1>
+        <a href="index.html">⬅ Back to Home</a>
+    </header>
+
+    <main class="converter">
+        <label for="type">Select Type:</label>
+        <select id="type">
+            <option value="length">Length (m ↔ km)</option>
+            <option value="weight">Weight (kg ↔ g)</option>
+            <option value="temperature">Temperature (°C ↔ °F)</option>
+        </select>
+
+        <input type="number" id="value" placeholder="Enter value">
+        <button onclick="convert()">Convert</button>
+
+        <h3 id="result"></h3>
+    </main>
+
+    <script src="js/unit.js"></script>
+
+</body>
+
+</html>
